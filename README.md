@@ -75,11 +75,17 @@ Authorization: Bearer demo-token
 
 默认测试账号：`tester` / `123456`
 
+## 接口测试文档
+
+- [接口测试执行摘要](docs/接口测试执行摘要.md) — GitHub 可直接查看
+- [接口测试用例（完整版）](docs/接口测试用例.xlsx) — 完整字段、测试数据与执行结果
+- [Postman 集合](postman/qa-practice.postman_collection.json) / [环境变量](postman/qa-practice.postman_environment.json)
+
 ## 当前进度
 
 - [x] D1：环境确认、仓库初始化
-- [ ] D2：Postman 基础
-- [ ] D3：接口用例设计
+- [x] D2：Postman 基础与集合导出
+- [x] D3：接口用例设计与执行
 - [ ] D4：Python + requests
 - [ ] D5：pytest 基础
 - [ ] D6：接口自动化 + 测试报告
