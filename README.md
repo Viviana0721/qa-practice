@@ -15,7 +15,10 @@ qa-practice/
 ├── mock_api/          # 本地练习用接口服务
 │   └── server.py
 ├── postman/           # Postman 集合与环境变量
-├── docs/              # 接口测试用例、测试报告等
+├── docs/              # 接口测试用例、手工与自动化测试报告
+├── tests/             # pytest 自动化测试
+├── scripts/           # requests 练习脚本
+├── reports/           # 测试结果文件
 ├── requirements.txt
 └── README.md
 ```
@@ -79,13 +82,24 @@ Authorization: Bearer demo-token
 
 - [接口测试执行摘要](docs/接口测试执行摘要.md) — GitHub 可直接查看
 - [接口测试用例（完整版）](docs/接口测试用例.xlsx) — 完整字段、测试数据与执行结果
+- [自动化测试报告](docs/自动化测试报告.md) — pytest 15 条自动化测试结果
 - [Postman 集合](postman/qa-practice.postman_collection.json) / [环境变量](postman/qa-practice.postman_environment.json)
+
+## 自动化测试
+
+先启动 Mock API，再在仓库根目录运行：
+
+```powershell
+pytest -v
+```
+
+当前自动化测试为 **15 passed**，覆盖健康检查、登录、鉴权、用户列表查询、用户 CRUD 和参数校验。
 
 ## 当前进度
 
 - [x] D1：环境确认、仓库初始化
 - [x] D2：Postman 基础与集合导出
 - [x] D3：接口用例设计与执行
-- [ ] D4：Python + requests
-- [ ] D5：pytest 基础
-- [ ] D6：接口自动化 + 测试报告
+- [x] D4：Python + requests
+- [x] D5：pytest 基础
+- [x] D6：接口自动化 + 测试报告
