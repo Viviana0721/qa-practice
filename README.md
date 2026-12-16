@@ -19,6 +19,7 @@ qa-practice/
 ├── tests/             # pytest 自动化测试
 ├── scripts/           # requests 练习脚本
 ├── reports/           # 测试结果文件
+├── sql/               # SQL 练习：schema、题目与参考答案
 ├── requirements.txt
 └── README.md
 ```
@@ -94,6 +95,10 @@ pytest -v
 ```
 
 当前自动化测试为 **15 passed**，覆盖健康检查、登录、鉴权、用户列表查询、用户 CRUD 和参数校验。
+
+## SQL 练习
+
+SQLite 练习的题目、建表脚本和参考答案见 [sql/README.md](sql/README.md)。
 
 ## 当前进度
 
