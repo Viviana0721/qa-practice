@@ -14,8 +14,8 @@
 qa-practice/
 ├── mock_api/          # 本地练习用接口服务
 │   └── server.py
-├── tests/             # 后续放 pytest 自动化脚本
-├── docs/              # 后续放测试用例、缺陷报告等文档
+├── postman/           # Postman 集合与环境变量
+├── docs/              # 接口测试用例、测试报告等
 ├── requirements.txt
 └── README.md
 ```
