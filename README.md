@@ -100,9 +100,9 @@ pytest -v
 
 ## UI 自动化
 
-本地练习页面：`web/login.html`  
-测试代码：`ui_tests/test_login_ui.py`  
-Page Object：`ui_tests/pages/login_page.py`（当前对象：`LoginPage`）
+本地练习页面：`web/login.html`、`web/register.html`  
+测试代码：`ui_tests/test_login_ui.py`、`ui_tests/test_register_ui.py`  
+Page Object：`ui_tests/pages/login_page.py`（`LoginPage`）、`ui_tests/pages/register_page.py`（`RegisterPage`）
 
 当前机器上直接由 ChromeDriver 启动 Chrome 时存在 profile 写入问题，因此本项目的 UI 自动化采用**附加到已打开 Chrome** 的方式。运行前先启动带调试端口的 Chrome：
 
@@ -116,7 +116,7 @@ Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentL
 pytest ui_tests -v
 ```
 
-当前结果：**5 passed**。测试会把 Chrome 导航到本地登录页，但不会关闭该浏览器窗口。
+当前结果：**8 passed**（5 条登录 + 3 条注册）。测试会把 Chrome 导航到本地练习页面，但不会关闭该浏览器窗口。
 
 说明：`pytest.ini` 中已将默认测试路径设为 `tests/`，所以直接运行 `pytest -v` 只跑 15 条接口自动化；UI 用例需要通过 `pytest ui_tests -v` 单独执行。`drivers/` 已被 `.gitignore` 忽略，不提交 ChromeDriver 二进制文件。
 

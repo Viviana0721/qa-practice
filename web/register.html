@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Selenium 注册练习</title>
+</head>
+<body>
+    <h1>注册练习</h1>
+
+    <label for="username">用户名</label>
+    <input id="username" name="username" type="text" placeholder="请输入用户名">
+
+    <label for="email">邮箱</label>
+    <input id="email" name="email" type="text" placeholder="请输入邮箱">
+
+    <label for="password">密码</label>
+    <input id="password" name="password" type="password" placeholder="请输入密码">
+
+    <label for="confirm-password">确认密码</label>
+    <input id="confirm-password" name="confirm_password" type="password" placeholder="请再次输入密码">
+
+    <button id="register-btn" type="button">注册</button>
+
+    <p id="message"></p>
+
+    <script>
+        document.getElementById("register-btn").addEventListener("click", function () {
+            const username = document.getElementById("username").value;
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirm-password").value;
+            const message = document.getElementById("message");
+
+            if (!username || !email || !password || !confirmPassword) {
+                message.textContent = "请填写完整信息";
+            } else if (password !== confirmPassword) {
+                message.textContent = "两次密码不一致";
+            } else {
+                message.textContent = "注册成功";
+            }
+        });
+    </script>
+</body>
+</html>
