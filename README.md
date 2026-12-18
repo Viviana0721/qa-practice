@@ -116,7 +116,7 @@ Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentL
 pytest ui_tests -v
 ```
 
-当前结果：**8 passed**（5 条登录 + 3 条注册）。测试会把 Chrome 导航到本地练习页面，但不会关闭该浏览器窗口。
+当前结果：**8 passed**（5 条登录参数化用例 + 3 条注册）。测试会把 Chrome 导航到本地练习页面，但不会关闭该浏览器窗口。
 
 说明：`pytest.ini` 中已将默认测试路径设为 `tests/`，所以直接运行 `pytest -v` 只跑 15 条接口自动化；UI 用例需要通过 `pytest ui_tests -v` 单独执行。`drivers/` 已被 `.gitignore` 忽略，不提交 ChromeDriver 二进制文件。
 
